@@ -1,19 +1,20 @@
 123 hp printer driver
 
 [hp envy 5055 driver](https://123hp-com-envy.com/123-hp-com-setup-envy5055/)
-hp envy 5052 driver
-hp envy 4520 driver
-hp envy 5661 driver
-hp envy 6255 driver
-hp envy 7155 driver
-hp envy 7158 driver
-hp envy 7640 driver
-hp envy 7645 driver
-hp envy 7855 driver
-hp envy 7858 driver
+[hp envy 5052 driver](https://123hp-com-envy.com/123-hp-com-setup-envy5052/)
+[hp envy 4520 driver](https://123hp-com-envy.com/123-hp-com-setup-envy4520/)
+[hp envy 5661 driver](https://123hp-com-envy.com/123-hp-com-setup-envy5661/)
+[hp envy 6255 driver](https://123hp-com-envy.com/123-hp-com-setup-envy6255/)
+[hp envy 7155 driver](https://123hp-com-envy.com/123-hp-com-setup-envy7155/)
+[hp envy 7158 driver](https://123hp-com-envy.com/123-hp-com-setup-envy7158/)
+[hp envy 7640 driver](https://123hp-com-envy.com/123-hp-com-setup-envy7640/)
+[hp envy 7645 driver](https://123hp-com-envy.com/123-hp-com-setup-envy7645/)
+[hp envy 7855 driver](https://123hp-com-envy.com/123-hp-com-setup-envy7855/)
+[hp envy 7858 driver](https://123hp-com-envy.com/123-hp-com-setup-envy7858/)
+
 
 123 hp printer setup
-[123.hp.com/envy5055](https://123hp-com-envy.com/123-hp-com-setup-envy5055/)
+[123.hp.com/setup 5055](https://123hp-com-envy.com/123-hp-com-setup-envy5055/)
 123.hp.com/setup 5052
 123.hp.com/setup 4520
 123.hp.com/setup 5661
@@ -26,7 +27,7 @@ hp envy 7858 driver
 123.hp.com/setup 7858
 
 123 hp envy printer support
-123.hp.com/envy5055
+[123.hp.com/envy5055](https://123hp-com-envy.com/123-hp-com-setup-envy5055/)
 123.hp.com/envy5052
 123.hp.com/envy4520
 123.hp.com/envy5661
@@ -39,7 +40,7 @@ hp envy 7858 driver
 123.hp.com/envy7858
 
 123 hp envy printer install
-hp envy 5055 install
+[hp envy 5055 install](https://123hp-com-envy.com/123-hp-com-setup-envy5055/)
 hp envy 5052 install
 hp envy 4520 install
 hp envy 5661 install
@@ -52,7 +53,7 @@ hp envy 7855 install
 hp envy 7858 install
 
 123 hp envy printer setup
-hp envy 5055 setup
+[hp envy 5055 setup](https://123hp-com-envy.com/123-hp-com-setup-envy5055/)
 hp envy 5052 setup
 hp envy 4520 setup
 hp envy 5661 setup

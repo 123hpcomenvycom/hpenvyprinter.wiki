@@ -1,39 +1,23 @@
 123 hp printer driver
 
 [hp envy 5055 driver](https://123hp-com-envy.com/123-hp-com-setup-envy5055/)
-
 [hp envy 5052 driver](https://123hp-com-envy.com/123-hp-com-setup-envy5052/)
-
 [hp envy 4520 driver](https://123hp-com-envy.com/123-hp-com-setup-envy4520/)
-
 [hp envy 5661 driver](https://123hp-com-envy.com/123-hp-com-setup-envy5661/)
-
 [hp envy 6255 driver](https://123hp-com-envy.com/123-hp-com-setup-envy6255/)
-
 [hp envy 7155 driver](https://123hp-com-envy.com/123-hp-com-setup-envy7155/)
-
 [hp envy 7158 driver](https://123hp-com-envy.com/123-hp-com-setup-envy7158/)
-
 [hp envy 7640 driver](https://123hp-com-envy.com/123-hp-com-setup-envy7640/)
-
 [hp envy 7645 driver](https://123hp-com-envy.com/123-hp-com-setup-envy7645/)
-
 [hp envy 7855 driver](https://123hp-com-envy.com/123-hp-com-setup-envy7855/)
-
 [hp envy 7858 driver](https://123hp-com-envy.com/123-hp-com-setup-envy7858/)
 123 hp printer setup
 [123.hp.com/setup 5055](https://123hp-com-envy.com/123-hp-com-setup-envy5055/)
-
 [123.hp.com/setup 5052](https://123hp-com-envy.com/123-hp-com-setup-envy5052/)
-
 [123.hp.com/setup 4520](https://123hp-com-envy.com/123-hp-com-setup-envy4520/)
-
 [123.hp.com/setup 5661](https://123hp-com-envy.com/123-hp-com-setup-envy5661/)
-
 [123.hp.com/setup 6255](https://123hp-com-envy.com/123-hp-com-setup-envy6255/)
-
 [123.hp.com/setup 7155](https://123hp-com-envy.com/123-hp-com-setup-envy7155/)
-
 [123.hp.com/setup 7158](https://123hp-com-envy.com/123-hp-com-setup-envy7158/)
 [123.hp.com/setup 7640](https://123hp-com-envy.com/123-hp-com-setup-envy7640/)
 [123.hp.com/setup 7645](https://123hp-com-envy.com/123-hp-com-setup-envy7645/)
